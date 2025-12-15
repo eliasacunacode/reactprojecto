@@ -1,0 +1,56 @@
+
+
+h1 {
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+  background-color: #efeae3;
+  font-family: "Google Sans Code", monospace;
+  font-weight: 600;
+  
+}
+.cardsection {
+  background-color: #eeb839;
+   display: flex;            
+  justify-content: center;  
+  align-items: flex-start; 
+  gap: 20px;                 
+  flex-wrap: wrap;  
+}
+
+.card {
+  width: 300px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: transform 0.2s ease;
+  font-family: Arial, sans-serif;
+  background-color: #fff;
+  margin: 10px;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.card-kinesio, .card-nutri, .card-enfermeria, .card-medicos, .card-terap {
+  padding: 15px;
+}
+
+.card-kinesio h3, .card-nutri h3, .card-enfermeria h3, .card-medicos h3, .card-terap h3 {
+  margin: 0 0 10px;
+  color: #333;
+}
+
+.card-kinesio p, .card-nutri p, .card-enfermeria p, .card-medicos p, .card-terap p {
+  color: #555;
+  font-size: 14px;
+  margin: 0;
+}

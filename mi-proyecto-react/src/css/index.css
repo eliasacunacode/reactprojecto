@@ -1,0 +1,193 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+header {
+  background-color: rgb(239, 234, 228);
+  display: flex;
+  justify-content: center;
+}
+.image-header {
+  width: 200px;
+  height: auto;
+}
+
+header ul {
+  display: flex;
+  gap: 50px;
+  list-style: none;
+}
+
+nav {
+  background-color: rgba(238, 184, 57);
+  padding: 10px 0;
+  width: 100%;
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 70px;
+  justify-content: center;
+}
+
+nav li a {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+nav li a:hover {
+  color: #000000;
+}
+
+.material-symbols-outlined {
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+  font-size: 20px;
+  line-height: 1;
+}
+
+.welcomehome {
+  text-align: center;
+}
+.welcomehome h1 {
+ 
+  padding: 30px;
+  background-color: #eeb839;
+  font-family: "Google Sans Code", monospace;
+  font-weight: 600;
+
+}
+
+.contenidohome {
+  display: flex;
+  background-color: #efeae3;
+  gap: 20px;
+  padding: 20px;
+}
+
+.contenidohome img {
+  width: 335px;
+  display: block;
+  padding: 10px;
+  gap: 15px;
+}
+
+.contenidohome p {
+  max-width: 600px;
+  line-height: 1.6;
+  text-align: justify;
+  padding: 4px;
+}
+
+.contenidohome .texto {
+  position: relative;
+  text-align: center;
+}
+
+.contenidohome .texto h3 {
+  position: absolute;
+  left: 200px;
+  padding: 20px;
+}
+
+.contenidohome .texto .ph3 {
+  position: absolute;
+  top: 200px;
+}
+
+footer {
+  background-color: #000000;
+}
+
+footer h4 {
+  color: white;
+  display: flex;
+  justify-content: center;
+  padding: 12px;
+}
+
+/* Resnposive         */
+/* Tablet */
+@media (max-width: 768px) {
+  .image-header { width: 150px; }
+
+  nav ul {
+    gap: 24px;
+    flex-wrap: wrap;
+    padding: 0 12px;
+  }
+  nav li a { font-size: 0.95rem; }
+  .material-symbols-outlined { font-size: 18px; }
+
+  .welcomehome h1 {
+    font-size: 1.8rem;
+    padding: 16px 20px;
+  }
+
+  .contenidohome {
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+  }
+  .contenidohome img {
+    width: 100%;
+    max-width: 420px;
+    padding: 0;
+  }
+
+  .contenidohome .texto {
+    position: static;
+    height: auto;
+    text-align: left;
+  }
+  .contenidohome .texto h3 {
+    position: static;
+    padding: 8px 0;
+  }
+  .contenidohome .texto .ph3 {
+    position: static;
+    margin-top: 8px;
+  }
+
+  .contenidohome p {
+    max-width: 100%;
+    padding: 0;
+  }
+}
+
+/* Celular */
+@media (max-width: 480px) {
+  .image-header { width: 120px; }
+
+  nav ul {
+    gap: 12px;
+    justify-content: space-around;
+  }
+  nav li a { gap: 4px; font-size: 0.9rem; }
+  .material-symbols-outlined { font-size: 16px; }
+
+  .welcomehome h1 {
+    font-size: 1.4rem;
+    padding: 10px 14px;
+  }
+
+  .contenidohome {
+    padding: 10px;
+  }
+  .contenidohome img {
+    max-width: 100%;
+  }
+}

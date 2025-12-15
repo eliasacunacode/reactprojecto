@@ -1,0 +1,36 @@
+.scroll-btn {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background-color: #ff9800;
+  color: white;
+  border: none;
+  border-radius: 50%; 
+  width: 50px;
+  height: 50px;
+  cursor: pointer;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.3); /* Sombrita */
+  z-index: 9999; /* Para que flote sobre todo lo demás */
+  
+  /* Flexbox para centrar la flecha */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  /* Animación suave al aparecer/desaparecer */
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.3s ease-in-out;
+}
+
+/* Clase para cuando debe ser visible */
+.scroll-btn.visible {
+  opacity: 1;
+  visibility: visible;
+}
+
+/* Efecto al pasar el mouse */
+.scroll-btn:hover {
+  background-color: #e65100; /* Un poco más oscuro */
+  transform: translateY(-3px); /* Se mueve un poquito hacia arriba */
+}

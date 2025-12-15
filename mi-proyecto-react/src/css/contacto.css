@@ -1,0 +1,93 @@
+
+
+#Contacto {
+  padding: 40px;
+  background-color: rgb(239, 234, 228);
+}
+
+#Contacto h1 {
+background: #eeb839;;
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+  font-family: "Google Sans Code", monospace;
+  font-weight: 600;
+
+ 
+}
+
+.form-contacto {
+  display: flex;
+  flex-direction: column;
+  max-width: 400px;
+  margin: 0 auto;
+  gap: 15px;
+}
+
+.form-contacto label {
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+.form-contacto input,
+.form-contacto textarea,
+.form-contacto select {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.form-contacto textarea {
+  resize: vertical;
+}
+
+.form-botones {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+.form-botones button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.form-botones button[type="submit"] {
+  background-color: #4CAF50;
+  color: white;
+}
+
+.form-botones button[type="reset"] {
+  background-color: #f44336;
+  color: white;
+}
+
+.btn-reset {
+  background-color: #f44336; 
+  color: white;
+  margin-left: 10px;
+}
+
+.btn-reset:hover {
+  background-color: #d32f2f;
+}
+
+/* Texto del mensaje de error */
+.error-msg {
+  color: #d32f2f;
+  font-size: 0.85rem;
+  margin-top: -10px; 
+  margin-bottom: 10px;
+  display: block;
+}
+
+/* Borde rojo cuando hay error */
+input.input-error,
+textarea.input-error {
+  border: 1px solid #d32f2f;
+  background-color: #fff4f4; /* Fondo rojizo muy suave */
+}
